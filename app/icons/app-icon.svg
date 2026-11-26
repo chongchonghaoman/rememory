@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="rm-aura" cx="50%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#7C5CFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rm-card-front" x1="156" y1="120" x2="356" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B6A4FF"/>
+      <stop offset="48%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#5335E0"/>
+    </linearGradient>
+    <linearGradient id="rm-card-back" x1="160" y1="180" x2="352" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#4328B8" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#08080B"/>
+  <rect width="512" height="512" rx="116" fill="url(#rm-aura)"/>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="3"/>
+  <!-- Back memory layer -->
+  <g transform="translate(256 278) rotate(45)">
+    <rect x="-102" y="-102" width="204" height="204" rx="34" fill="url(#rm-card-back)" stroke="#A48EFF" stroke-opacity="0.36" stroke-width="3"/>
+  </g>
+  <!-- Front recall prism -->
+  <g transform="translate(256 234) rotate(45)">
+    <rect x="-102" y="-102" width="204" height="204" rx="34" fill="url(#rm-card-front)"/>
+    <rect x="-100.5" y="-100.5" width="201" height="201" rx="32.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+  </g>
+  <!-- Recall colon anchor (:) -->
+  <circle cx="256" cy="204" r="16" fill="#F8F7FC"/>
+  <circle cx="256" cy="264" r="16" fill="#F8F7FC" fill-opacity="0.9"/>
+</svg>

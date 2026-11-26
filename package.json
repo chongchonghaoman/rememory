@@ -1,0 +1,15 @@
+{
+  "name": "rememory",
+  "version": "3.0.0",
+  "description": "RE:MEMORY — evidence-grounded personal memory system powered by FSRS-6",
+  "private": true,
+  "scripts": {
+    "start": "node tools/preview-v3.mjs",
+    "test": "node --test tests/core.test.mjs tests/import-function.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chongchonghaoman/rememory.git"
+  },
+  "license": "MIT"
+}
