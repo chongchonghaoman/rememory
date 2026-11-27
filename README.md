@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://lexiroam.metrolabs.mobi">在线体验</a> ·
+  <a href="https://metrolabs.mobi/#/project/rememory">作品集案例</a> ·
   <a href="#核心理念">核心理念</a> ·
   <a href="#主要功能">主要功能</a> ·
   <a href="#技术架构">技术架构</a> ·
